@@ -1,0 +1,18 @@
+# ROS build files
+build/
+install/
+log/
+
+# System files
+*.log
+*.tmp
+*.swp
+
+# Large files
+*.bag
+*.png
+*.jpg
+
+# Backup files
+*~
+*.backup
