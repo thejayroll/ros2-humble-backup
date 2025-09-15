@@ -1,0 +1,10 @@
+/opt/ros/humble/share/rviz_assimp_vendor/package.xml
+/opt/ros/humble/share/ros2interface/package.xml
+/opt/ros/humble/share/gazebo_ros2_control/package.xml
+/opt/ros/humble/share/nav2_amcl/package.xml
+/opt/ros/humble/share/ompl/package.xml
+/opt/ros/humble/share/rqt_srv/package.xml
+/opt/ros/humble/share/ros2pkg/package.xml
+/opt/ros/humble/share/ros2_control_test_assets/package.xml
+/opt/ros/humble/share/libcurl_vendor/package.xml
+/opt/ros/humble/share/topic_monitor/package.xml

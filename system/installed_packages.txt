@@ -1,0 +1,503 @@
+ii  cmake                                                           3.22.1-1ubuntu1.22.04.2                 amd64        cross-platform, open-source make system
+ii  gazebo                                                          11.10.2+dfsg-1                          amd64        Open Source Robotics Simulator - Binaries
+ii  gazebo-common                                                   11.10.2+dfsg-1                          all          Open Source Robotics Simulator - Shared files
+ii  gazebo-plugin-base                                              11.10.2+dfsg-1                          amd64        Open Source Robotics Simulator - base plug-ins
+ii  gir1.2-glib-2.0:amd64                                           1.72.0-1                                amd64        Introspection data for GLib, GObject, Gio and GModule
+ii  gir1.2-ibus-1.0:amd64                                           1.5.26-4                                amd64        Intelligent Input Bus - introspection data
+ii  gir1.2-packagekitglib-1.0                                       1.2.5-2ubuntu3                          amd64        GObject introspection data for the PackageKit GLib library
+ii  krb5-multidev:amd64                                             1.19.2-2ubuntu0.7                       amd64        development files for MIT Kerberos without Heimdal conflict
+ii  libfreexl-dev:amd64                                             1.0.6-1                                 amd64        library for direct reading of Microsoft Excel spreadsheets - devel
+ii  libfreexl1:amd64                                                1.0.6-1                                 amd64        library for direct reading of Microsoft Excel spreadsheets
+ii  libgazebo-dev                                                   11.10.2+dfsg-1                          amd64        Open Source Robotics Simulator - Development Files
+ii  libgazebo11:amd64                                               11.10.2+dfsg-1                          amd64        Open Source Robotics Simulator - shared library
+ii  libgirepository-1.0-1:amd64                                     1.72.0-1                                amd64        Library for handling GObject introspection data (runtime library)
+ii  libgssapi-krb5-2:amd64                                          1.19.2-2ubuntu0.7                       amd64        MIT Kerberos runtime libraries - krb5 GSS-API Mechanism
+ii  libgssrpc4:amd64                                                1.19.2-2ubuntu0.7                       amd64        MIT Kerberos runtime libraries - GSS enabled ONCRPC
+ii  libignition-gazebo6:amd64                                       6.16.0-2~jammy                          amd64        Gazebo Sim classes and functions for robot apps - Shared library
+ii  libignition-gazebo6-dev:amd64                                   6.16.0-2~jammy                          amd64        Gazebo Sim classes and functions for robot apps - Development files
+ii  libignition-gazebo6-plugins:amd64                               6.16.0-2~jammy                          amd64        Gazebo Sim classes and functions for robot apps - Plugins
+ii  libk5crypto3:amd64                                              1.19.2-2ubuntu0.7                       amd64        MIT Kerberos runtime libraries - Crypto Library
+ii  libkadm5clnt-mit12:amd64                                        1.19.2-2ubuntu0.7                       amd64        MIT Kerberos runtime libraries - Administration Clients
+ii  libkadm5srv-mit12:amd64                                         1.19.2-2ubuntu0.7                       amd64        MIT Kerberos runtime libraries - KDC and Admin Server
+ii  libkdb5-10:amd64                                                1.19.2-2ubuntu0.7                       amd64        MIT Kerberos runtime libraries - Kerberos database
+ii  libkrb5-3:amd64                                                 1.19.2-2ubuntu0.7                       amd64        MIT Kerberos runtime libraries
+ii  libkrb5-dev:amd64                                               1.19.2-2ubuntu0.7                       amd64        headers and development libraries for MIT Kerberos
+ii  libkrb5support0:amd64                                           1.19.2-2ubuntu0.7                       amd64        MIT Kerberos runtime libraries - Support library
+ii  libopenni-sensor-pointclouds0                                   5.1.0.41.9-4                            amd64        Microsoft Kinect sensor modules for the OpenNI framework
+ii  libz3-4:amd64                                                   4.8.12-1                                amd64        theorem prover from Microsoft Research - runtime libraries
+ii  python3-colcon-ros                                              0.5.0-100                               all          Extension for colcon to support ROS packages.
+ii  python3-colorama                                                0.4.4-1                                 all          Cross-platform colored terminal text in Python - Python 3.x
+ii  python3-gi                                                      3.42.1-0ubuntu1                         amd64        Python 3 bindings for gobject-introspection libraries
+ii  python3-rosdep                                                  0.26.0-1                                all          rosdep package manager abstraction tool for ROS
+ii  python3-rosdep-modules                                          0.26.0-1                                all          rosdep package manager abstraction tool for ROS
+ii  python3-rosdistro                                               1.0.1-100                               all          A tool to work with rosdistro files
+ii  python3-rosdistro-modules                                       1.0.1-1                                 all          A tool to work with rosdistro files
+ii  python3-rospkg-modules                                          1.6.0-1                                 all          ROS package library
+ii  ros-build-essential                                             1.0.1                                   all          Packages expected when building any ROS package
+ii  ros-dev-tools                                                   1.0.1                                   all          Developer Tools for ROS
+ii  ros-humble-ackermann-msgs                                       2.0.2-3jammy.20250719.004258            amd64        ROS2 messages for robots using Ackermann steering.
+ii  ros-humble-ackermann-steering-controller                        2.49.1-1jammy.20250731.185652           amd64        Steering controller for Ackermann kinematics.
+ii  ros-humble-action-msgs                                          1.2.2-1jammy.20250719.011325            amd64        Messages and service definitions common among all ROS actions.
+ii  ros-humble-action-tutorials-cpp                                 0.20.5-1jammy.20250719.024807           amd64        C++ action tutorial cpp code
+ii  ros-humble-action-tutorials-interfaces                          0.20.5-1jammy.20250719.011605           amd64        Action tutorials action
+ii  ros-humble-action-tutorials-py                                  0.20.5-1jammy.20250719.020504           amd64        Python action tutorial code
+ii  ros-humble-actionlib-msgs                                       4.9.0-1jammy.20250719.004300            amd64        A package containing some message definitions used in the implementation of ROS 1 actions.
+ii  ros-humble-admittance-controller                                2.49.1-1jammy.20250731.182742           amd64        Implementation of admittance controllers for different input and output interface.
+ii  ros-humble-ament-cmake                                          1.3.12-1jammy.20250701.021045           amd64        The entry point package for the ament buildsystem in CMake.
+ii  ros-humble-ament-cmake-auto                                     1.3.12-1jammy.20250701.023608           amd64        The auto-magic functions for ease to use of the ament buildsystem in CMake.
+ii  ros-humble-ament-cmake-copyright                                0.12.14-1jammy.20250718.231522          amd64        The CMake API for ament_copyright to check every source file contains copyright reference.
+ii  ros-humble-ament-cmake-core                                     1.3.12-1jammy.20250701.005441           amd64        The core of the ament buildsystem in CMake.
+ii  ros-humble-ament-cmake-cppcheck                                 0.12.14-1jammy.20250718.232306          amd64        The CMake API for ament_cppcheck to perform static code analysis on C/C++ code using Cppcheck.
+ii  ros-humble-ament-cmake-cpplint                                  0.12.14-1jammy.20250718.232326          amd64        The CMake API for ament_cpplint to lint C / C++ code using cpplint.
+ii  ros-humble-ament-cmake-export-definitions                       1.3.12-1jammy.20250701.011358           amd64        The ability to export definitions to downstream packages in the ament buildsystem.
+ii  ros-humble-ament-cmake-export-dependencies                      1.3.12-1jammy.20250701.011607           amd64        The ability to export dependencies to downstream packages in the ament buildsystem in CMake.
+ii  ros-humble-ament-cmake-export-include-directories               1.3.12-1jammy.20250701.011607           amd64        The ability to export include directories to downstream packages in the ament buildsystem in CMake.
+ii  ros-humble-ament-cmake-export-interfaces                        1.3.12-1jammy.20250701.011817           amd64        The ability to export interfaces to downstream packages in the ament buildsystem in CMake.
+ii  ros-humble-ament-cmake-export-libraries                         1.3.12-1jammy.20250701.011611           amd64        The ability to export libraries to downstream packages in the ament buildsystem in CMake.
+ii  ros-humble-ament-cmake-export-link-flags                        1.3.12-1jammy.20250701.011612           amd64        The ability to export link flags to downstream packages in the ament buildsystem.
+ii  ros-humble-ament-cmake-export-targets                           1.3.12-1jammy.20250701.011836           amd64        The ability to export targets to downstream packages in the ament buildsystem in CMake.
+ii  ros-humble-ament-cmake-flake8                                   0.12.14-1jammy.20250718.232346          amd64        The CMake API for ament_flake8 to check code syntax and style conventions with flake8.
+ii  ros-humble-ament-cmake-gen-version-h                            1.3.12-1jammy.20250701.012952           amd64        Generate a C header containing the version number of the package
+ii  ros-humble-ament-cmake-gmock                                    1.3.12-1jammy.20250701.012952           amd64        The ability to add Google mock-based tests in the ament buildsystem in CMake.
+ii  ros-humble-ament-cmake-gtest                                    1.3.12-1jammy.20250701.012110           amd64        The ability to add gtest-based tests in the ament buildsystem in CMake.
+ii  ros-humble-ament-cmake-include-directories                      1.3.12-1jammy.20250701.011618           amd64        The functionality to order include directories according to a chain of prefixes in the ament buildsystem in CMake.
+ii  ros-humble-ament-cmake-libraries                                1.3.12-1jammy.20250701.011511           amd64        The functionality to deduplicate libraries in the ament buildsystem in CMake.
+ii  ros-humble-ament-cmake-lint-cmake                               0.12.14-1jammy.20250718.231306          amd64        The CMake API for ament_lint_cmake to lint CMake code using cmakelint.
+ii  ros-humble-ament-cmake-pep257                                   0.12.14-1jammy.20250718.232349          amd64        The CMake API for ament_pep257 to check code against the docstring style conventions in PEP 257.
+ii  ros-humble-ament-cmake-pytest                                   1.3.12-1jammy.20250701.012931           amd64        The ability to run Python tests using pytest in the ament buildsystem in CMake.
+ii  ros-humble-ament-cmake-python                                   1.3.12-1jammy.20250701.011622           amd64        The ability to use Python in the ament buildsystem in CMake.
+ii  ros-humble-ament-cmake-ros                                      0.10.0-3jammy.20250718.233533           amd64        The ROS specific CMake bits in the ament buildsystem.
+ii  ros-humble-ament-cmake-target-dependencies                      1.3.12-1jammy.20250701.011815           amd64        The ability to add definitions, include directories and libraries of a package to a target in the ament buildsystem in CMake.
+ii  ros-humble-ament-cmake-test                                     1.3.12-1jammy.20250701.011837           amd64        The ability to add tests in the ament buildsystem in CMake.
+ii  ros-humble-ament-cmake-uncrustify                               0.12.14-1jammy.20250718.232325          amd64        The CMake API for ament_uncrustify to check code against styleconventions using uncrustify.
+ii  ros-humble-ament-cmake-version                                  1.3.12-1jammy.20250701.011519           amd64        The ability to override the exported package version in the ament buildsystem.
+ii  ros-humble-ament-cmake-xmllint                                  0.12.14-1jammy.20250718.232349          amd64        The CMake API for ament_xmllint to check XML file using xmmlint.
+ii  ros-humble-ament-copyright                                      0.12.14-1jammy.20250718.230934          amd64        The ability to check source files for copyright and license information.
+ii  ros-humble-ament-cppcheck                                       0.12.14-1jammy.20250718.225923          amd64        The ability to perform static code analysis on C/C++ code using Cppcheck and generate xUnit test result files.
+ii  ros-humble-ament-cpplint                                        0.12.14-1jammy.20250718.231251          amd64        The ability to check code against the Google style conventions using cpplint and generate xUnit test result files.
+ii  ros-humble-ament-flake8                                         0.12.14-1jammy.20250718.230459          amd64        The ability to check code for style and syntax conventions with flake8.
+ii  ros-humble-ament-index-cpp                                      1.4.0-2jammy.20250718.233542            amd64        C++ API to access the ament resource index.
+ii  ros-humble-ament-index-python                                   1.4.0-2jammy.20250718.231234            amd64        Python API to access the ament resource index.
+ii  ros-humble-ament-lint                                           0.12.14-1jammy.20250718.225926          amd64        Providing common API for ament linter packages.
+ii  ros-humble-ament-lint-auto                                      0.12.14-1jammy.20250718.225929          amd64        The auto-magic functions for ease to use of the ament linters in CMake.
+ii  ros-humble-ament-lint-cmake                                     0.12.14-1jammy.20250718.231237          amd64        The ability to lint CMake code using cmakelint and generate xUnit test result files.
+ii  ros-humble-ament-lint-common                                    0.12.14-1jammy.20250718.232620          amd64        The list of commonly used linters in the ament build system in CMake.
+ii  ros-humble-ament-package                                        0.14.1-1jammy.20250522.030837           amd64        The parser for the manifest files in the ament buildsystem.
+ii  ros-humble-ament-pep257                                         0.12.14-1jammy.20250718.230819          amd64        The ability to check code against the docstring style conventions in PEP 257 and generate xUnit test result files.
+ii  ros-humble-ament-uncrustify                                     0.12.14-1jammy.20250718.231228          amd64        The ability to check code against style conventions using uncrustify and generate xUnit test result files.
+ii  ros-humble-ament-xmllint                                        0.12.14-1jammy.20250718.231247          amd64        The ability to check XML files like the package manifest using xmllint and generate xUnit test result files.
+ii  ros-humble-angles                                               1.15.0-1jammy.20250701.021637           amd64        This package provides a set of simple math utilities to work with angles.
+ii  ros-humble-backward-ros                                         1.0.8-2jammy.20250701.011851            amd64        The backward_ros package is a ros wrapper of backward-cpp from https://github.com/bombela/backward-cpp
+ii  ros-humble-behaviortree-cpp-v3                                  3.8.7-1jammy.20250719.031901            amd64        This package provides the Behavior Trees core library.
+ii  ros-humble-bicycle-steering-controller                          2.49.1-1jammy.20250731.185828           amd64        Steering controller with bicycle kinematics.
+ii  ros-humble-bond                                                 4.1.2-1jammy.20250719.003902            amd64        A bond allows two processes, A and B, to know when the other has terminated, either cleanly or by crashing.
+ii  ros-humble-bondcpp                                              4.1.2-1jammy.20250719.024825            amd64        C++ implementation of bond, a mechanism for checking when another process has terminated.
+ii  ros-humble-builtin-interfaces                                   1.2.2-1jammy.20250719.002426            amd64        A package containing message and service definitions for types defined in the OMG IDL Platform Specific Model.
+ii  ros-humble-camera-calibration-parsers                           3.1.12-1jammy.20250719.023717           amd64        camera_calibration_parsers contains routines for reading and writing camera calibration parameters.
+ii  ros-humble-camera-info-manager                                  3.1.12-1jammy.20250719.024137           amd64        This package provides a C++ interface for camera calibration information.
+ii  ros-humble-cartographer                                         2.0.9004-1jammy.20250701.011854         amd64        Cartographer is a system that provides real-time simultaneous localization and mapping (SLAM) in 2D and 3D across multiple platforms and sensor configurations.
+ii  ros-humble-cartographer-ros                                     2.0.9002-1jammy.20250728.071919         amd64        Cartographer is a system that provides real-time simultaneous localization and mapping (SLAM) in 2D and 3D across multiple platforms and sensor configurations.
+ii  ros-humble-cartographer-ros-msgs                                2.0.9002-1jammy.20250719.005029         amd64        ROS messages for the cartographer_ros package.
+ii  ros-humble-chomp-motion-planner                                 2.5.9-1jammy.20250728.090259            amd64        chomp_motion_planner
+ii  ros-humble-class-loader                                         2.2.0-3jammy.20250719.000100            amd64        The class_loader package is a ROS-independent package for loading plugins during runtime and the foundation of the higher level ROS &quot;pluginlib&quot; library.
+ii  ros-humble-common-interfaces                                    4.9.0-1jammy.20250719.012555            amd64        common_interfaces contains messages and services that are widely used by other ROS packages.
+ii  ros-humble-composition                                          0.20.5-1jammy.20250719.041253           amd64        Examples for composing multiple nodes in a single process.
+ii  ros-humble-composition-interfaces                               1.2.2-1jammy.20250719.003310            amd64        A package containing message and service definitions for managing composable nodes in a container process.
+ii  ros-humble-compressed-image-transport                           2.5.3-1jammy.20250719.035525            amd64        Compressed_image_transport provides a plugin to image_transport for transparently sending images encoded as JPEG or PNG.
+ii  ros-humble-console-bridge-vendor                                1.4.1-1jammy.20250718.233135            amd64        Wrapper around console_bridge, providing nothing but a dependency on console_bridge, on some systems.
+ii  ros-humble-control-msgs                                         4.8.0-1jammy.20250719.011604            amd64        control_msgs contains base messages and actions useful for controlling robots.
+ii  ros-humble-control-toolbox                                      3.6.1-1jammy.20250722.173419            amd64        The control toolbox contains modules that are useful across all controllers.
+ii  ros-humble-controller-interface                                 2.51.0-1jammy.20250719.035304           amd64        Description of controller_interface
+ii  ros-humble-controller-manager                                   2.51.0-1jammy.20250728.071916           amd64        Description of controller_manager
+ii  ros-humble-controller-manager-msgs                              2.51.0-1jammy.20250719.002742           amd64        Messages and services for the controller manager.
+ii  ros-humble-costmap-queue                                        1.1.18-1jammy.20250728.092418           amd64        The costmap_queue package
+ii  ros-humble-cv-bridge                                            3.2.1-1jammy.20250719.005721            amd64        This contains CvBridge, which converts between ROS2 Image messages and OpenCV images.
+ii  ros-humble-demo-nodes-cpp                                       0.20.5-1jammy.20250719.051730           amd64        C++ nodes which were previously in the ros2/examples repository but are now just used for demo purposes.
+ii  ros-humble-demo-nodes-cpp-native                                0.20.5-1jammy.20250719.041252           amd64        C++ nodes which access the native handles of the rmw implementation.
+ii  ros-humble-demo-nodes-py                                        0.20.5-1jammy.20250719.020651           amd64        Python nodes which were previously in the ros2/examples repository but are now just used for demo purposes.
+ii  ros-humble-depthimage-to-laserscan                              2.5.1-1jammy.20250719.024803            amd64        depthimage_to_laserscan
+ii  ros-humble-desktop                                              0.10.0-1jammy.20250728.103041           amd64        A package which extends 'ros_base' and includes high level packages like vizualization tools and demos.
+ii  ros-humble-diagnostic-msgs                                      4.9.0-1jammy.20250719.005330            amd64        A package containing some diagnostics related message and service definitions.
+ii  ros-humble-diagnostic-updater                                   4.0.6-1jammy.20250719.041255            amd64        diagnostic_updater contains tools for easily updating diagnostics.
+ii  ros-humble-diff-drive-controller                                2.49.1-1jammy.20250731.182916           amd64        Controller for a differential-drive mobile base.
+ii  ros-humble-domain-coordinator                                   0.10.0-3jammy.20250718.231113           amd64        A tool to coordinate unique ROS_DOMAIN_IDs across multiple processes
+ii  ros-humble-dummy-map-server                                     0.20.5-1jammy.20250719.023759           amd64        dummy map server node
+ii  ros-humble-dummy-robot-bringup                                  0.20.5-1jammy.20250728.071926           amd64        dummy robot bringup
+ii  ros-humble-dummy-sensors                                        0.20.5-1jammy.20250719.023805           amd64        dummy sensor nodes
+ii  ros-humble-dwb-core                                             1.1.18-1jammy.20250728.091352           amd64        TODO
+ii  ros-humble-dwb-critics                                          1.1.18-1jammy.20250728.092818           amd64        The dwb_critics package
+ii  ros-humble-dwb-msgs                                             1.1.18-1jammy.20250719.011230           amd64        Message/Service definitions specifically for the dwb_core
+ii  ros-humble-dwb-plugins                                          1.1.18-1jammy.20250728.091720           amd64        Standard implementations of the GoalChecker and TrajectoryGenerators for dwb_core
+ii  ros-humble-dynamixel-sdk                                        3.8.4-1jammy.20250701.021710            amd64        This package is wrapping version of ROBOTIS Dynamixel SDK for ROS 2.
+ii  ros-humble-effort-controllers                                   2.49.1-1jammy.20250731.185445           amd64        Generic controller for forwarding commands.
+ii  ros-humble-eigen-stl-containers                                 1.1.0-1jammy.20250701.022309            amd64        This package provides a set of typedef's that allow using Eigen datatypes in STL containers
+ii  ros-humble-eigen3-cmake-module                                  0.1.1-4jammy.20250718.231722            amd64        Exports a custom CMake module to find Eigen3.
+ii  ros-humble-example-interfaces                                   0.9.3-2jammy.20250719.012007            amd64        Contains message and service definitions used by the examples.
+ii  ros-humble-examples-rclcpp-minimal-action-client                0.15.4-1jammy.20250719.024831           amd64        Minimal action client examples
+ii  ros-humble-examples-rclcpp-minimal-action-server                0.15.4-1jammy.20250719.024848           amd64        Minimal action server examples
+ii  ros-humble-examples-rclcpp-minimal-client                       0.15.4-1jammy.20250719.023902           amd64        Examples of minimal service clients
+ii  ros-humble-examples-rclcpp-minimal-composition                  0.15.4-1jammy.20250719.024850           amd64        Minimalist examples of composing nodes in the same process
+ii  ros-humble-examples-rclcpp-minimal-publisher                    0.15.4-1jammy.20250719.023909           amd64        Examples of minimal publisher nodes
+ii  ros-humble-examples-rclcpp-minimal-service                      0.15.4-1jammy.20250719.024137           amd64        A minimal service server which adds two numbers
+ii  ros-humble-examples-rclcpp-minimal-subscriber                   0.15.4-1jammy.20250719.024902           amd64        Examples of minimal subscribers
+ii  ros-humble-examples-rclcpp-minimal-timer                        0.15.4-1jammy.20250719.024137           amd64        Examples of minimal nodes which have timers
+ii  ros-humble-examples-rclcpp-multithreaded-executor               0.15.4-1jammy.20250719.024139           amd64        Package containing example of how to implement a multithreaded executor
+ii  ros-humble-examples-rclpy-executors                             0.15.4-1jammy.20250719.020649           amd64        Examples of creating and using exectors to run multiple nodes in the same process
+ii  ros-humble-examples-rclpy-minimal-action-client                 0.15.4-1jammy.20250719.020702           amd64        Examples of minimal action clients using rclpy.
+ii  ros-humble-examples-rclpy-minimal-action-server                 0.15.4-1jammy.20250719.020712           amd64        Examples of minimal action servers using rclpy.
+ii  ros-humble-examples-rclpy-minimal-client                        0.15.4-1jammy.20250719.020715           amd64        Examples of minimal service clients using rclpy.
+ii  ros-humble-examples-rclpy-minimal-publisher                     0.15.4-1jammy.20250719.020720           amd64        Examples of minimal publishers using rclpy.
+ii  ros-humble-examples-rclpy-minimal-service                       0.15.4-1jammy.20250719.020723           amd64        Examples of minimal service servers using rclpy.
+ii  ros-humble-examples-rclpy-minimal-subscriber                    0.15.4-1jammy.20250719.020721           amd64        Examples of minimal subscribers using rclpy.
+ii  ros-humble-fastcdr                                              1.0.24-2jammy.20250701.011925           amd64        CDR serialization implementation.
+ii  ros-humble-fastrtps                                             2.6.10-1jammy.20250718.233605           amd64        *eprosima Fast DDS* (formerly Fast RTPS) is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group).
+ii  ros-humble-fastrtps-cmake-module                                2.2.2-2jammy.20250718.232819            amd64        Provide CMake module to find eProsima FastRTPS.
+ii  ros-humble-filters                                              2.2.2-1jammy.20250722.172504            amd64        This library provides a standardized interface for processing data as a sequence of filters.
+ii  ros-humble-foonathan-memory-vendor                              1.2.0-3jammy.20250718.233416            amd64        Foonathan/memory vendor package for Fast-RTPS.
+ii  ros-humble-force-torque-sensor-broadcaster                      2.49.1-1jammy.20250731.182741           amd64        Controller to publish state of force-torque sensors.
+ii  ros-humble-forward-command-controller                           2.49.1-1jammy.20250731.184939           amd64        Generic controller for forwarding commands.
+ii  ros-humble-gazebo-dev                                           3.9.0-1jammy.20250701.022615            amd64        Provides a cmake config for the default version of Gazebo for the ROS distribution.
+ii  ros-humble-gazebo-msgs                                          3.9.0-1jammy.20250719.005912            amd64        Message and service data structures for interacting with Gazebo from ROS2.
+ii  ros-humble-gazebo-plugins                                       3.9.0-1jammy.20250728.073833            amd64        Robot-independent Gazebo plugins for sensors, motors and dynamic reconfigurable components.
+ii  ros-humble-gazebo-ros                                           3.9.0-1jammy.20250719.042130            amd64        Utilities to interface with Gazebo through ROS.
+ii  ros-humble-gazebo-ros-pkgs                                      3.9.0-1jammy.20250728.091119            amd64        Interface for using ROS with the Gazebo simulator.
+ii  ros-humble-gazebo-ros2-control                                  0.4.10-1jammy.20250728.081057           amd64        gazebo_ros2_control
+ii  ros-humble-generate-parameter-library                           0.5.0-1jammy.20250719.043949            amd64        CMake to generate ROS parameter library.
+ii  ros-humble-generate-parameter-library-py                        0.5.0-1jammy.20250718.231225            amd64        Python to generate ROS parameter library.
+ii  ros-humble-geographic-msgs                                      1.0.6-1jammy.20250719.005128            amd64        ROS messages for Geographic Information Systems.
+ii  ros-humble-geometric-shapes                                     2.3.2-1jammy.20250719.024143            amd64        This package contains generic definitions of geometric shapes and bodies.
+ii  ros-humble-geometry-msgs                                        4.9.0-1jammy.20250719.004320            amd64        A package containing some geometry related message definitions.
+ii  ros-humble-geometry2                                            0.25.16-1jammy.20250728.072610          amd64        A metapackage to bring in the default packages second generation Transform Library in ros, tf2.
+ii  ros-humble-gmock-vendor                                         1.10.9006-1jammy.20250701.012110        amd64        The package provides GoogleMock.
+ii  ros-humble-gpio-controllers                                     2.49.1-1jammy.20250731.184947           amd64        Controllers to interact with gpios.
+ii  ros-humble-gripper-controllers                                  2.49.1-1jammy.20250731.185223           amd64        The gripper_controllers package
+ii  ros-humble-gtest-vendor                                         1.10.9006-1jammy.20250701.012018        amd64        The package provides GoogleTest.
+ii  ros-humble-gz-ros2-control                                      0.7.15-1jammy.20250728.083109           amd64        Gazebo ros2_control package allows to control simulated robots using ros2_control framework.
+ii  ros-humble-hardware-interface                                   2.51.0-1jammy.20250719.033002           amd64        ros2_control hardware interface
+ii  ros-humble-ignition-cmake2-vendor                               0.0.2-2jammy.20250718.233501            amd64        This package provides the Ignition CMake 2.x library.
+ii  ros-humble-ignition-math6-vendor                                0.0.2-2jammy.20250718.233840            amd64        This package provides the Ignition Math 6.x library.
+ii  ros-humble-image-geometry                                       3.2.1-1jammy.20250719.010024            amd64        `image_geometry` contains C++ and Python libraries for interpreting images geometrically.
+ii  ros-humble-image-tools                                          0.20.5-1jammy.20250719.041305           amd64        Tools to capture and play back images to and from DDS subscriptions and publications.
+ii  ros-humble-image-transport                                      3.1.12-1jammy.20250719.025547           amd64        image_transport should always be used to subscribe to and publish images.
+ii  ros-humble-imu-filter-madgwick                                  2.1.5-1jammy.20250728.074939            amd64        Filter which fuses angular velocities, accelerations, and (optionally) magnetic readings from a generic IMU device into an orientation.
+ii  ros-humble-imu-sensor-broadcaster                               2.49.1-1jammy.20250731.182710           amd64        Controller to publish readings of IMU sensors.
+ii  ros-humble-interactive-marker-twist-server                      2.1.1-1jammy.20250728.085713            amd64        Interactive control for generic Twist-based robots using interactive markers
+ii  ros-humble-interactive-markers                                  2.3.2-2jammy.20250728.075011            amd64        3D interactive marker communication library for RViz and similar tools.
+ii  ros-humble-intra-process-demo                                   0.20.5-1jammy.20250719.024216           amd64        Demonstrations of intra process communication.
+ii  ros-humble-joint-limits                                         2.51.0-1jammy.20250719.032339           amd64        Interfaces for handling of joint limits for controllers or hardware.
+ii  ros-humble-joint-state-broadcaster                              2.49.1-1jammy.20250731.182726           amd64        Broadcaster to publish joint state
+ii  ros-humble-joint-state-publisher                                2.4.0-1jammy.20250719.042451            amd64        This package contains a tool for setting and publishing joint state values for a given URDF.
+ii  ros-humble-joint-state-publisher-gui                            2.4.0-1jammy.20250719.042749            amd64        This package contains a GUI tool for setting and publishing joint state values for a given URDF.
+ii  ros-humble-joint-trajectory-controller                          2.49.1-1jammy.20250731.185011           amd64        Controller for executing joint-space trajectories on a group of joints
+ii  ros-humble-joy                                                  3.3.0-1jammy.20250719.024942            amd64        The joy package contains joy_node, a node that interfaces a generic joystick to ROS 2.
+ii  ros-humble-kdl-parser                                           2.6.4-1jammy.20250719.001019            amd64        The Kinematics and Dynamics Library (KDL) defines a tree structure to represent the kinematic and dynamic parameters of a robot mechanism.
+ii  ros-humble-keyboard-handler                                     0.0.5-1jammy.20250718.232859            amd64        Handler for input from keyboard
+ii  ros-humble-kinematics-interface                                 0.4.0-1jammy.20250719.043631            amd64        Kinematics interface for ROS 2 control
+ii  ros-humble-laser-geometry                                       2.4.0-2jammy.20250728.065204            amd64        This package contains a class for converting from a 2D laser scan as defined by sensor_msgs/LaserScan into a point cloud as defined by sensor_msgs/PointCloud or sensor_msgs/PointCloud2.
+ii  ros-humble-launch                                               1.0.10-1jammy.20250718.231717           amd64        The ROS launch tool.
+ii  ros-humble-launch-ros                                           0.19.10-1jammy.20250719.020739          amd64        ROS specific extensions to the launch tool.
+ii  ros-humble-launch-testing                                       1.0.10-1jammy.20250718.232207           amd64        A package to create tests which involve launch files and multiple processes.
+ii  ros-humble-launch-testing-ament-cmake                           1.0.10-1jammy.20250718.233200           amd64        A package providing cmake functions for running launch tests from the build.
+ii  ros-humble-launch-testing-ros                                   0.19.10-1jammy.20250719.040952          amd64        A package providing utilities for writing ROS2 enabled launch tests.
+ii  ros-humble-launch-xml                                           1.0.10-1jammy.20250718.232044           amd64        XML frontend for the launch package.
+ii  ros-humble-launch-yaml                                          1.0.10-1jammy.20250718.232046           amd64        YAML frontend for the launch package.
+ii  ros-humble-libcurl-vendor                                       3.1.3-1jammy.20250701.022705            amd64        Wrapper around libcurl, it provides a fixed CMake module and an ExternalProject build of it.
+ii  ros-humble-libstatistics-collector                              1.3.4-1jammy.20250719.014944            amd64        Lightweight aggregation utilities to collect statistics and measure message metrics.
+ii  ros-humble-libyaml-vendor                                       1.2.2-2jammy.20250719.000054            amd64        Vendored version of libyaml.
+ii  ros-humble-lifecycle                                            0.20.5-1jammy.20250719.042813           amd64        Package containing demos for lifecycle implementation
+ii  ros-humble-lifecycle-msgs                                       1.2.2-1jammy.20250719.002148            amd64        A package containing some lifecycle related message and service definitions.
+ii  ros-humble-logging-demo                                         0.20.5-1jammy.20250719.041328           amd64        Examples for using and configuring loggers.
+ii  ros-humble-map-msgs                                             2.1.0-3jammy.20250719.005922            amd64        This package defines messages commonly used in mapping packages.
+ii  ros-humble-mecanum-drive-controller                             2.49.1-1jammy.20250731.185223           amd64        Implementation of mecanum drive controller for 4 wheel drive.
+ii  ros-humble-message-filters                                      4.3.8-1jammy.20250719.025001            amd64        A set of ROS2 message filters which take in messages and may output those messages at a later time, based on the conditions that filter needs met.
+ii  ros-humble-moveit-common                                        2.5.9-1jammy.20250718.232746            amd64        Common support functionality used throughout MoveIt
+ii  ros-humble-moveit-core                                          2.5.9-1jammy.20250728.073718            amd64        Core libraries used by MoveIt
+ii  ros-humble-moveit-kinematics                                    2.5.9-1jammy.20250728.093256            amd64        Package for all inverse kinematics solvers in MoveIt
+ii  ros-humble-moveit-msgs                                          2.2.1-1jammy.20250719.012318            amd64        Messages, services and actions used by MoveIt
+ii  ros-humble-moveit-planners                                      2.5.9-1jammy.20250728.105121            amd64        Meta package that installs all available planners for MoveIt
+ii  ros-humble-moveit-planners-chomp                                2.5.9-1jammy.20250728.090615            amd64        The interface for using CHOMP within MoveIt
+ii  ros-humble-moveit-planners-ompl                                 2.5.9-1jammy.20250728.094301            amd64        MoveIt interface to OMPL
+ii  ros-humble-moveit-ros-move-group                                2.5.9-1jammy.20250728.093542            amd64        The move_group node for MoveIt
+ii  ros-humble-moveit-ros-occupancy-map-monitor                     2.5.9-1jammy.20250728.090308            amd64        Components of MoveIt connecting to occupancy map
+ii  ros-humble-moveit-ros-planning                                  2.5.9-1jammy.20250728.090716            amd64        Planning components of MoveIt that use ROS
+ii  ros-humble-moveit-ros-planning-interface                        2.5.9-1jammy.20250728.103048            amd64        Components of MoveIt that offer simpler interfaces to planning and execution
+ii  ros-humble-moveit-ros-robot-interaction                         2.5.9-1jammy.20250728.093306            amd64        Components of MoveIt that offer interaction via interactive markers
+ii  ros-humble-moveit-ros-visualization                             2.5.9-1jammy.20250728.103731            amd64        Components of MoveIt that offer visualization
+ii  ros-humble-moveit-ros-warehouse                                 2.5.9-1jammy.20250728.093458            amd64        Components of MoveIt connecting to MongoDB
+ii  ros-humble-moveit-simple-controller-manager                     2.5.9-1jammy.20250728.090318            amd64        A generic, simple controller manager plugin for MoveIt.
+ii  ros-humble-nav-2d-msgs                                          1.1.18-1jammy.20250719.010945           amd64        Basic message types for two dimensional navigation, extending from geometry_msgs::Pose2D.
+ii  ros-humble-nav-2d-utils                                         1.1.18-1jammy.20250728.074704           amd64        A handful of useful utility functions for nav_2d packages.
+ii  ros-humble-nav-msgs                                             4.9.0-1jammy.20250719.005401            amd64        A package containing some navigation related message and service definitions.
+ii  ros-humble-nav2-amcl                                            1.1.18-1jammy.20250728.074620           amd64        amcl is a probabilistic localization system for a robot moving in 2D.
+ii  ros-humble-nav2-behavior-tree                                   1.1.18-1jammy.20250728.074641           amd64        TODO
+ii  ros-humble-nav2-behaviors                                       1.1.18-1jammy.20250728.091350           amd64        TODO
+ii  ros-humble-nav2-bringup                                         1.1.18-1jammy.20250728.104701           amd64        Bringup scripts and configurations for the Nav2 stack
+ii  ros-humble-nav2-bt-navigator                                    1.1.18-1jammy.20250728.091450           amd64        TODO
+ii  ros-humble-nav2-collision-monitor                               1.1.18-1jammy.20250728.091135           amd64        Collision Monitor
+ii  ros-humble-nav2-common                                          1.1.18-1jammy.20250719.021052           amd64        Common support functionality used throughout the navigation 2 stack
+ii  ros-humble-nav2-constrained-smoother                            1.1.18-1jammy.20250728.091454           amd64        Ceres constrained smoother
+ii  ros-humble-nav2-controller                                      1.1.18-1jammy.20250728.091442           amd64        Controller action interface
+ii  ros-humble-nav2-core                                            1.1.18-1jammy.20250728.091148           amd64        A set of headers for plugins core to the Nav2 stack
+ii  ros-humble-nav2-costmap-2d                                      1.1.18-1jammy.20250728.084938           amd64        This package provides an implementation of a 2D costmap that takes in sensor data from the world, builds a 2D or 3D occupancy grid of the data (depending on whether a voxel based implementation is used), and inflates costs in a 2D costmap based on the occupancy grid and a user specified inflation radius.
+ii  ros-humble-nav2-dwb-controller                                  1.1.18-1jammy.20250728.093323           amd64        ROS2 controller (DWB) metapackage
+ii  ros-humble-nav2-lifecycle-manager                               1.1.18-1jammy.20250728.074649           amd64        A controller/manager for the lifecycle nodes of the Navigation 2 system
+ii  ros-humble-nav2-map-server                                      1.1.18-1jammy.20250728.084303           amd64        Refactored map server for ROS2 Navigation
+ii  ros-humble-nav2-mppi-controller                                 1.1.18-1jammy.20250728.091353           amd64        nav2_mppi_controller
+ii  ros-humble-nav2-msgs                                            1.1.18-1jammy.20250719.034125           amd64        Messages and service files for the Nav2 stack
+ii  ros-humble-nav2-navfn-planner                                   1.1.18-1jammy.20250728.091513           amd64        TODO
+ii  ros-humble-nav2-planner                                         1.1.18-1jammy.20250728.091510           amd64        TODO
+ii  ros-humble-nav2-regulated-pure-pursuit-controller               1.1.18-1jammy.20250728.091351           amd64        Regulated Pure Pursuit Controller
+ii  ros-humble-nav2-rotation-shim-controller                        1.1.18-1jammy.20250728.092413           amd64        Rotation Shim Controller
+ii  ros-humble-nav2-rviz-plugins                                    1.1.18-1jammy.20250728.102649           amd64        Navigation 2 plugins for rviz
+ii  ros-humble-nav2-simple-commander                                1.1.18-1jammy.20250719.034649           amd64        An importable library for writing mobile robot applications in python3
+ii  ros-humble-nav2-smac-planner                                    1.1.18-1jammy.20250728.091625           amd64        Smac global planning plugin: A*, Hybrid-A*, State Lattice
+ii  ros-humble-nav2-smoother                                        1.1.18-1jammy.20250728.091655           amd64        Smoother action interface
+ii  ros-humble-nav2-theta-star-planner                              1.1.18-1jammy.20250728.091703           amd64        Theta* Global Planning Plugin
+ii  ros-humble-nav2-util                                            1.1.18-1jammy.20250728.073830           amd64        TODO
+ii  ros-humble-nav2-velocity-smoother                               1.1.18-1jammy.20250728.084301           amd64        Nav2's Output velocity smoother
+ii  ros-humble-nav2-voxel-grid                                      1.1.18-1jammy.20250719.024327           amd64        voxel_grid provides an implementation of an efficient 3D voxel grid.
+ii  ros-humble-nav2-waypoint-follower                               1.1.18-1jammy.20250728.091716           amd64        A waypoint follower navigation server
+ii  ros-humble-navigation2                                          1.1.18-1jammy.20250728.103122           amd64        ROS2 Navigation Stack
+ii  ros-humble-object-recognition-msgs                              2.0.0-3jammy.20250719.012004            amd64        Object_recognition_msgs contains the ROS message and the actionlib definition used in object_recognition_core
+ii  ros-humble-octomap                                              1.9.8-1jammy.20250701.011527            amd64        The OctoMap library implements a 3D occupancy grid mapping approach, providing data structures and mapping algorithms in C++.
+ii  ros-humble-octomap-msgs                                         2.0.1-1jammy.20250719.010944            amd64        This package provides messages and serializations / conversion for the OctoMap library.
+ii  ros-humble-ompl                                                 1.7.0-3jammy.20250701.012311            amd64        OMPL is a free sampling-based motion planning library.
+ii  ros-humble-orocos-kdl-vendor                                    0.2.5-1jammy.20250718.232944            amd64        Wrapper around orocos_kdl, providing nothing but a dependency on orocos_kdl on some systems.
+ii  ros-humble-osrf-pycommon                                        2.1.6-1jammy.20250701.012314            amd64        Commonly needed Python modules, used by Python software developed at OSRF.
+ii  ros-humble-parameter-traits                                     0.5.0-1jammy.20250719.031923            amd64        Functions and types for rclcpp::Parameter
+ii  ros-humble-pcl-conversions                                      2.4.5-2jammy.20250719.034859            amd64        Provides conversions from PCL data types and ROS message types
+ii  ros-humble-pcl-msgs                                             1.0.0-7jammy.20250719.005936            amd64        Package containing PCL (Point Cloud Library)-related ROS messages.
+ii  ros-humble-pendulum-control                                     0.20.5-1jammy.20250719.042246           amd64        Demonstrates ROS 2's realtime capabilities with a simulated inverted pendulum.
+ii  ros-humble-pendulum-msgs                                        0.20.5-1jammy.20250719.010553           amd64        Custom messages for real-time pendulum control.
+ii  ros-humble-pid-controller                                       2.49.1-1jammy.20250731.185223           amd64        Controller based on PID implememenation from control_toolbox package.
+ii  ros-humble-pilz-industrial-motion-planner                       2.5.9-1jammy.20250728.103732            amd64        MoveIt plugin to generate industrial trajectories PTP, LIN, CIRC and sequences thereof.
+ii  ros-humble-pluginlib                                            5.1.0-3jammy.20250719.000608            amd64        The pluginlib package provides tools for writing and dynamically loading plugins using the ROS build infrastructure.
+ii  ros-humble-pose-broadcaster                                     2.49.1-1jammy.20250731.185009           amd64        Broadcaster to publish cartesian states.
+ii  ros-humble-position-controllers                                 2.49.1-1jammy.20250731.185436           amd64        Generic position controller for forwarding position commands.
+ii  ros-humble-pybind11-vendor                                      2.4.2-1jammy.20250701.023136            amd64        Wrapper around pybind11.
+ii  ros-humble-python-cmake-module                                  0.10.0-2jammy.20250718.233024           amd64        Provide CMake module with extra functionality for Python.
+ii  ros-humble-python-orocos-kdl-vendor                             0.2.5-1jammy.20250718.233102            amd64        Wrapper around PyKDL, providing nothing but a dependency on PyKDL on some systems.
+ii  ros-humble-python-qt-binding                                    1.1.2-1jammy.20250718.233024            amd64        This stack provides Python bindings for Qt.
+ii  ros-humble-qt-dotgraph                                          2.2.4-1jammy.20250718.233620            amd64        qt_dotgraph provides helpers to work with dot graphs.
+ii  ros-humble-qt-gui                                               2.2.4-1jammy.20250718.233303            amd64        qt_gui provides the infrastructure for an integrated graphical user interface based on Qt.
+ii  ros-humble-qt-gui-cpp                                           2.2.4-1jammy.20250719.001141            amd64        qt_gui_cpp provides the foundation for C++-bindings for qt_gui and creates bindings for every generator available.
+ii  ros-humble-qt-gui-py-common                                     2.2.4-1jammy.20250718.233256            amd64        qt_gui_py_common provides common functionality for GUI plugins written in Python.
+ii  ros-humble-quality-of-service-demo-cpp                          0.20.5-1jammy.20250719.025041           amd64        C++ Demo applications for Quality of Service features
+ii  ros-humble-quality-of-service-demo-py                           0.20.5-1jammy.20250719.020740           amd64        Python Demo applications for Quality of Service features
+ii  ros-humble-random-numbers                                       2.0.1-3jammy.20250718.231309            amd64        This library contains wrappers for generating floating point values, integers, quaternions using boost libraries.
+ii  ros-humble-range-sensor-broadcaster                             2.49.1-1jammy.20250731.185222           amd64        Controller to publish readings of range sensors.
+ii  ros-humble-rcl                                                  5.3.10-1jammy.20250719.014055           amd64        The ROS client library common implementation.
+ii  ros-humble-rcl-action                                           5.3.10-1jammy.20250719.014945           amd64        Package containing a C-based ROS action implementation
+ii  ros-humble-rcl-interfaces                                       1.2.2-1jammy.20250719.002647            amd64        The ROS client library common interfaces.
+ii  ros-humble-rcl-lifecycle                                        5.3.10-1jammy.20250719.014945           amd64        Package containing a C-based lifecycle implementation
+ii  ros-humble-rcl-logging-interface                                2.3.1-1jammy.20250719.000101            amd64        Interface that rcl_logging backends needs to implement.
+ii  ros-humble-rcl-logging-spdlog                                   2.3.1-1jammy.20250719.000153            amd64        Implementation of rcl_logging API for an spdlog backend.
+ii  ros-humble-rcl-yaml-param-parser                                5.3.10-1jammy.20250719.000723           amd64        Parse a YAML parameter file and populate the C data structure.
+ii  ros-humble-rclcpp                                               16.0.14-1jammy.20250719.015249          amd64        The ROS client library in C++.
+ii  ros-humble-rclcpp-action                                        16.0.14-1jammy.20250719.024328          amd64        Adds action APIs for C++.
+ii  ros-humble-rclcpp-components                                    16.0.14-1jammy.20250719.024356          amd64        Package containing tools for dynamically loadable components
+ii  ros-humble-rclcpp-lifecycle                                     16.0.14-1jammy.20250719.024356          amd64        Package containing a prototype for lifecycle implementation
+ii  ros-humble-rclpy                                                3.3.17-1jammy.20250719.020051           amd64        Package containing the Python client.
+ii  ros-humble-rcpputils                                            2.4.5-1jammy.20250718.235329            amd64        Package containing utility code for C++.
+ii  ros-humble-rcutils                                              5.1.6-1jammy.20250718.234448            amd64        Package containing various utility types and functions for C
+ii  ros-humble-realtime-tools                                       2.14.0-1jammy.20250719.034137           amd64        Contains a set of tools that can be used from a hard realtime thread, without breaking the realtime behavior.
+ii  ros-humble-resource-retriever                                   3.1.3-1jammy.20250718.234149            amd64        This package retrieves data from url-format files such as http://, ftp://, package:// file://, etc., and loads the data into memory.
+ii  ros-humble-rmw                                                  6.1.2-1jammy.20250719.000255            amd64        Contains the ROS middleware API.
+ii  ros-humble-rmw-dds-common                                       1.6.0-2jammy.20250719.002220            amd64        Define a common interface between DDS implementations of ROS middleware.
+ii  ros-humble-rmw-fastrtps-cpp                                     6.2.8-1jammy.20250719.012320            amd64        Implement the ROS middleware interface using eProsima FastRTPS static code generation in C++.
+ii  ros-humble-rmw-fastrtps-shared-cpp                              6.2.8-1jammy.20250719.002545            amd64        Code shared on static and dynamic type support of rmw_fastrtps_cpp.
+ii  ros-humble-rmw-implementation                                   2.8.5-1jammy.20250719.012730            amd64        Proxy implementation of the ROS 2 Middleware Interface.
+ii  ros-humble-rmw-implementation-cmake                             6.1.2-1jammy.20250718.233031            amd64        CMake functions which can discover and enumerate available implementations.
+ii  ros-humble-robot-localization                                   3.5.3-1jammy.20250728.074611            amd64        Provides nonlinear state estimation through sensor fusion of an abritrary number of sensors.
+ii  ros-humble-robot-state-publisher                                3.0.3-2jammy.20250728.065521            amd64        This package take the joint angles of a robot as input, and publishes the 3D poses of the robot links to tf2, using a kinematic tree model of the robot.
+ii  ros-humble-ros-base                                             0.10.0-1jammy.20250728.072758           amd64        A package which extends 'ros_core' and includes other basic functionalities like tf2 and urdf.
+ii  ros-humble-ros-core                                             0.10.0-1jammy.20250719.043315           amd64        A package to aggregate the packages required to use publish / subscribe, services, generate messages and other core ROS concepts.
+ii  ros-humble-ros-environment                                      3.2.2-1jammy.20250701.011457            amd64        The package provides the environment variables `ROS_VERSION` and `ROS_DISTRO`.
+ii  ros-humble-ros-gz-interfaces                                    0.244.20-1jammy.20250719.005401         amd64        Message and service data structures for interacting with Gazebo from ROS2.
+ii  ros-humble-ros-workspace                                        1.0.2-2jammy.20250701.005808            amd64        Provides the prefix level environment files for ROS 2 packages.
+ii  ros-humble-ros2-control                                         2.51.0-1jammy.20250728.083907           amd64        Metapackage for ROS2 control related packages
+ii  ros-humble-ros2-control-test-assets                             2.51.0-1jammy.20250701.023227           amd64        The package provides shared test resources for ros2_control stack
+ii  ros-humble-ros2-controllers                                     2.49.1-1jammy.20250731.190248           amd64        Metapackage for ros2_controllers related packages
+ii  ros-humble-ros2action                                           0.18.13-1jammy.20250719.041333          amd64        The action command for ROS 2 command line tools.
+ii  ros-humble-ros2bag                                              0.15.15-1jammy.20250719.041334          amd64        Entry point for rosbag in ROS 2
+ii  ros-humble-ros2cli                                              0.18.13-1jammy.20250719.020752          amd64        Framework for ROS 2 command line tools.
+ii  ros-humble-ros2cli-common-extensions                            0.1.1-4jammy.20250719.043107            amd64        Meta package for ros2cli common extensions
+ii  ros-humble-ros2component                                        0.18.13-1jammy.20250719.042424          amd64        The component command for ROS 2 command line tools.
+ii  ros-humble-ros2controlcli                                       2.51.0-1jammy.20250728.083541           amd64        The ROS 2 command line tools for ROS2 Control.
+ii  ros-humble-ros2doctor                                           0.18.13-1jammy.20250719.041334          amd64        A command line tool to check potential issues in a ROS 2 system
+ii  ros-humble-ros2interface                                        0.18.13-1jammy.20250719.041332          amd64        The interface command for ROS 2 command line tools
+ii  ros-humble-ros2launch                                           0.19.10-1jammy.20250719.041937          amd64        The launch command for ROS 2 command line tools.
+ii  ros-humble-ros2lifecycle                                        0.18.13-1jammy.20250719.041924          amd64        The lifecycle command for ROS 2 command line tools.
+ii  ros-humble-ros2multicast                                        0.18.13-1jammy.20250719.021123          amd64        The multicast command for ROS 2 command line tools.
+ii  ros-humble-ros2node                                             0.18.13-1jammy.20250719.041334          amd64        The node command for ROS 2 command line tools.
+ii  ros-humble-ros2param                                            0.18.13-1jammy.20250719.041923          amd64        The param command for ROS 2 command line tools.
+ii  ros-humble-ros2pkg                                              0.18.13-1jammy.20250719.041355          amd64        The pkg command for ROS 2 command line tools.
+ii  ros-humble-ros2run                                              0.18.13-1jammy.20250719.041928          amd64        The run command for ROS 2 command line tools.
+ii  ros-humble-ros2service                                          0.18.13-1jammy.20250719.041358          amd64        The service command for ROS 2 command line tools.
+ii  ros-humble-ros2topic                                            0.18.13-1jammy.20250719.041505          amd64        The topic command for ROS 2 command line tools.
+ii  ros-humble-rosbag2                                              0.15.15-1jammy.20250719.043627          amd64        Meta package for rosbag2 related packages
+ii  ros-humble-rosbag2-compression                                  0.15.15-1jammy.20250719.030840          amd64        Compression implementations for rosbag2 bags and messages.
+ii  ros-humble-rosbag2-compression-zstd                             0.15.15-1jammy.20250719.031357          amd64        Zstandard compression library implementation of rosbag2_compression
+ii  ros-humble-rosbag2-cpp                                          0.15.15-1jammy.20250719.025746          amd64        C++ ROSBag2 client library
+ii  ros-humble-rosbag2-interfaces                                   0.15.15-1jammy.20250719.002649          amd64        Interface definitions for controlling rosbag2
+ii  ros-humble-rosbag2-py                                           0.15.15-1jammy.20250719.033533          amd64        Python API for rosbag2
+ii  ros-humble-rosbag2-storage                                      0.15.15-1jammy.20250719.024800          amd64        ROS2 independent storage format to store serialized ROS2 messages
+ii  ros-humble-rosbag2-storage-default-plugins                      0.15.15-1jammy.20250719.025451          amd64        ROSBag2 SQLite3 storage plugin
+ii  ros-humble-rosbag2-transport                                    0.15.15-1jammy.20250719.031627          amd64        Layer encapsulating ROS middleware to allow rosbag2 to be used with or without middleware
+ii  ros-humble-rosgraph-msgs                                        1.2.2-1jammy.20250719.002807            amd64        Messages relating to the ROS Computation Graph.
+ii  ros-humble-rosidl-adapter                                       3.1.7-1jammy.20250718.233101            amd64        API and scripts to parse .msg/.srv/.action files and convert them to .idl.
+ii  ros-humble-rosidl-cli                                           3.1.7-1jammy.20250718.231315            amd64        Command line tools for ROS interface generation.
+ii  ros-humble-rosidl-cmake                                         3.1.7-1jammy.20250718.233348            amd64        The CMake functionality to invoke code generation for ROS interface files.
+ii  ros-humble-rosidl-default-generators                            1.2.0-2jammy.20250719.002008            amd64        A configuration package defining the default ROS interface generators.
+ii  ros-humble-rosidl-default-runtime                               1.2.0-2jammy.20250719.002001            amd64        A configuration package defining the runtime for the ROS interfaces.
+ii  ros-humble-rosidl-generator-c                                   3.1.7-1jammy.20250719.000024            amd64        Generate the ROS interfaces in C.
+ii  ros-humble-rosidl-generator-cpp                                 3.1.7-1jammy.20250719.000556            amd64        Generate the ROS interfaces in C++.
+ii  ros-humble-rosidl-generator-py                                  0.14.5-1jammy.20250719.001235           amd64        Generate the ROS interfaces in Python.
+ii  ros-humble-rosidl-parser                                        3.1.7-1jammy.20250718.233219            amd64        The parser for `.idl` ROS interface files.
+ii  ros-humble-rosidl-runtime-c                                     3.1.7-1jammy.20250718.235508            amd64        Provides definitions, initialization and finalization functions, and macros for getting and working with rosidl typesupport types in C.
+ii  ros-humble-rosidl-runtime-cpp                                   3.1.7-1jammy.20250719.000048            amd64        Provides definitions and templated functions for getting and working with rosidl typesupport types in C++.
+ii  ros-humble-rosidl-runtime-py                                    0.9.3-1jammy.20250719.012328            amd64        Runtime utilities for working with generated ROS interfaces in Python.
+ii  ros-humble-rosidl-typesupport-c                                 2.0.2-1jammy.20250719.000308            amd64        Generate the type support for C messages.
+ii  ros-humble-rosidl-typesupport-cpp                               2.0.2-1jammy.20250719.000722            amd64        Generate the type support for C++ messages.
+ii  ros-humble-rosidl-typesupport-fastrtps-c                        2.2.2-2jammy.20250719.001032            amd64        Generate the C interfaces for eProsima FastRTPS.
+ii  ros-humble-rosidl-typesupport-fastrtps-cpp                      2.2.2-2jammy.20250719.000836            amd64        Generate the C++ interfaces for eProsima FastRTPS.
+ii  ros-humble-rosidl-typesupport-interface                         3.1.7-1jammy.20250718.233051            amd64        The interface for rosidl typesupport packages.
+ii  ros-humble-rosidl-typesupport-introspection-c                   3.1.7-1jammy.20250719.000039            amd64        Generate the message type support for dynamic message construction in C.
+ii  ros-humble-rosidl-typesupport-introspection-cpp                 3.1.7-1jammy.20250719.000547            amd64        Generate the message type support for dynamic message construction in C++.
+ii  ros-humble-rpyutils                                             0.2.1-2jammy.20250718.231317            amd64        Package containing various utility types and functions for Python
+ii  ros-humble-rqt-action                                           2.0.1-3jammy.20250719.040650            amd64        rqt_action provides a feature to introspect all available ROS action types.
+ii  ros-humble-rqt-bag                                              1.1.5-1jammy.20250719.040539            amd64        rqt_bag provides a GUI plugin for displaying and replaying ROS bag files.
+ii  ros-humble-rqt-bag-plugins                                      1.1.5-1jammy.20250719.043857            amd64        rqt_bag provides a GUI plugin for displaying and replaying ROS bag files.
+ii  ros-humble-rqt-common-plugins                                   1.2.0-1jammy.20250719.043927            amd64        rqt_common_plugins metapackage provides ROS backend graphical tools suite that can be used on/off of robot runtime.
+ii  ros-humble-rqt-console                                          2.0.3-1jammy.20250719.040136            amd64        rqt_console provides a GUI plugin for displaying and filtering ROS messages.
+ii  ros-humble-rqt-graph                                            1.3.1-1jammy.20250719.040213            amd64        rqt_graph provides a GUI plugin for visualizing the ROS computation graph.
+ii  ros-humble-rqt-gui                                              1.1.7-1jammy.20250719.020529            amd64        rqt_gui provides the main to start an instance of the ROS integrated graphical user interface provided by qt_gui.
+ii  ros-humble-rqt-gui-cpp                                          1.1.7-1jammy.20250719.032609            amd64        rqt_gui_cpp enables GUI plugins to use the C++ client library for ROS.
+ii  ros-humble-rqt-gui-py                                           1.1.7-1jammy.20250719.035828            amd64        rqt_gui_py enables GUI plugins to use the Python client library for ROS.
+ii  ros-humble-rqt-image-view                                       1.2.0-2jammy.20250719.034051            amd64        rqt_image_view provides a GUI plugin for displaying images using image_transport.
+ii  ros-humble-rqt-msg                                              1.2.0-1jammy.20250719.040554            amd64        A Python GUI plugin for introspecting available ROS message types.
+ii  ros-humble-rqt-plot                                             1.1.5-1jammy.20250719.040634            amd64        rqt_plot provides a GUI plugin visualizing numeric values in a 2D plot using different plotting backends.
+ii  ros-humble-rqt-publisher                                        1.5.0-1jammy.20250719.040632            amd64        rqt_publisher provides a GUI plugin for publishing arbitrary messages with fixed or computed field values.
+ii  ros-humble-rqt-py-common                                        1.1.7-1jammy.20250719.020846            amd64        rqt_py_common provides common functionality for rqt plugins written in Python.
+ii  ros-humble-rqt-py-console                                       1.0.2-3jammy.20250719.040441            amd64        rqt_py_console is a Python GUI plugin providing an interactive Python console.
+ii  ros-humble-rqt-reconfigure                                      1.1.2-1jammy.20250719.040407            amd64        This rqt plugin provides a way to view and edit parameters on nodes.
+ii  ros-humble-rqt-service-caller                                   1.0.5-3jammy.20250719.040945            amd64        rqt_service_caller provides a GUI plugin for calling arbitrary services.
+ii  ros-humble-rqt-shell                                            1.0.2-3jammy.20250719.040632            amd64        rqt_shell is a Python GUI plugin providing an interactive shell.
+ii  ros-humble-rqt-srv                                              1.0.3-3jammy.20250719.040909            amd64        A Python GUI plugin for introspecting available ROS message types.
+ii  ros-humble-rqt-topic                                            1.5.0-1jammy.20250719.040131            amd64        rqt_topic provides a GUI plugin for displaying debug information about ROS topics including publishers, subscribers, publishing rate, and ROS Messages.
+ii  ros-humble-rsl                                                  1.2.0-3jammy.20250719.031731            amd64        ROS Support Library
+ii  ros-humble-rttest                                               0.13.0-2jammy.20250718.233059           amd64        Instrumentation library for real-time performance testing
+ii  ros-humble-ruckig                                               0.9.2-1jammy.20250701.012137            amd64        Instantaneous Motion Generation for Robots and Machines.
+ii  ros-humble-rviz-assimp-vendor                                   11.2.19-1jammy.20250718.233408          amd64        Wrapper around assimp, providing nothing but a dependency on assimp, on some systems.
+ii  ros-humble-rviz-common                                          11.2.19-1jammy.20250728.075236          amd64        Common rviz API, used by rviz plugins and applications.
+ii  ros-humble-rviz-default-plugins                                 11.2.19-1jammy.20250728.091100          amd64        Several default plugins for rviz to cover the basic functionality.
+ii  ros-humble-rviz-ogre-vendor                                     11.2.19-1jammy.20250718.235909          amd64        Wrapper around ogre3d, it provides a fixed CMake module and an ExternalProject build of ogre.
+ii  ros-humble-rviz-rendering                                       11.2.19-1jammy.20250719.003256          amd64        Library which provides the 3D rendering functionality in rviz.
+ii  ros-humble-rviz2                                                11.2.19-1jammy.20250728.102649          amd64        3D visualization tool for ROS.
+ii  ros-humble-sdl2-vendor                                          3.3.0-1jammy.20250701.023350            amd64        Vendor library for SDL2.
+ii  ros-humble-sensor-msgs                                          4.9.0-1jammy.20250719.005058            amd64        A package containing some sensor data related message and service definitions.
+ii  ros-humble-sensor-msgs-py                                       4.9.0-1jammy.20250719.005908            amd64        A package for easy creation and reading of PointCloud2 messages in Python.
+ii  ros-humble-shape-msgs                                           4.9.0-1jammy.20250719.005446            amd64        A package containing some message definitions which describe geometric shapes.
+ii  ros-humble-shared-queues-vendor                                 0.15.15-1jammy.20250716.201149          amd64        Vendor package for concurrent queues from moodycamel
+ii  ros-humble-slam-toolbox                                         2.6.10-1jammy.20250728.102652           amd64        This package provides a sped up improved slam karto with updated SDK and visualization and modification toolsets
+ii  ros-humble-smclib                                               4.1.2-1jammy.20250718.233132            amd64        The State Machine Compiler (SMC) from http://smc.sourceforge.net/ converts a language-independent description of a state machine into the source code to support that state machine.
+ii  ros-humble-spdlog-vendor                                        1.3.1-1jammy.20250718.233124            amd64        Wrapper around spdlog, providing nothing but a dependency on spdlog, on some systems.
+ii  ros-humble-sqlite3-vendor                                       0.15.15-1jammy.20250716.201156          amd64        SQLite 3 vendor package
+ii  ros-humble-srdfdom                                              2.0.7-1jammy.20250719.035917            amd64        Parser for Semantic Robot Description Format (SRDF).
+ii  ros-humble-sros2                                                0.10.7-1jammy.20250719.042814           amd64        Command line tools for managing SROS2 keys
+ii  ros-humble-sros2-cmake                                          0.10.7-1jammy.20250719.043124           amd64        CMake macros to configure security
+ii  ros-humble-statistics-msgs                                      1.2.2-1jammy.20250719.003315            amd64        Message definitions for reporting statistics for topics and system resources.
+ii  ros-humble-std-msgs                                             4.9.0-1jammy.20250719.003323            amd64        A package containing some standard message definitions.
+ii  ros-humble-std-srvs                                             4.9.0-1jammy.20250719.002426            amd64        A package containing some standard service definitions.
+ii  ros-humble-steering-controllers-library                         2.49.1-1jammy.20250731.185120           amd64        Package for steering robot configurations including odometry and interfaces.
+ii  ros-humble-stereo-msgs                                          4.9.0-1jammy.20250719.010005            amd64        A package containing some stereo camera related message definitions.
+ii  ros-humble-tango-icons-vendor                                   0.1.1-3jammy.20250718.233139            amd64        tango_icons_vendor provides the public domain Tango icons for non-linux systems (Tango Icon Library) from the Tango Desktop Project
+ii  ros-humble-tcb-span                                             1.0.2-2jammy.20250701.023431            amd64        Implementation of C++20's std::span
+ii  ros-humble-teleop-twist-joy                                     2.4.8-1jammy.20250719.041315            amd64        Generic joystick teleop for twist robots.
+ii  ros-humble-teleop-twist-keyboard                                2.4.0-1jammy.20250719.020758            amd64        A robot-agnostic teleoperation node to convert keyboard commands to Twist messages.
+ii  ros-humble-tf-transformations                                   1.1.0-1jammy.20250718.231224            amd64        Reimplementation of the tf/transformations.py library for common Python spatial operations
+ii  ros-humble-tf2                                                  0.25.16-1jammy.20250725.164248          amd64        tf2 is the second generation of the transform library, which lets the user keep track of multiple coordinate frames over time.
+ii  ros-humble-tf2-bullet                                           0.25.16-1jammy.20250728.065751          amd64        tf2_bullet
+ii  ros-humble-tf2-eigen                                            0.25.16-1jammy.20250725.170031          amd64        tf2_eigen
+ii  ros-humble-tf2-eigen-kdl                                        0.25.16-1jammy.20250725.165108          amd64        Conversion functions between: - Eigen and KDL
+ii  ros-humble-tf2-geometry-msgs                                    0.25.16-1jammy.20250728.072234          amd64        tf2_geometry_msgs
+ii  ros-humble-tf2-kdl                                              0.25.16-1jammy.20250728.072318          amd64        KDL binding for tf2
+ii  ros-humble-tf2-msgs                                             0.25.16-1jammy.20250725.164219          amd64        tf2_msgs
+ii  ros-humble-tf2-py                                               0.25.16-1jammy.20250725.164948          amd64        The tf2_py package
+ii  ros-humble-tf2-ros                                              0.25.16-1jammy.20250725.165207          amd64        This package contains the C++ ROS bindings for the tf2 library
+ii  ros-humble-tf2-ros-py                                           0.25.16-1jammy.20250728.065951          amd64        This package contains the ROS Python bindings for the tf2 library
+ii  ros-humble-tf2-sensor-msgs                                      0.25.16-1jammy.20250728.072332          amd64        Small lib to transform sensor_msgs with tf.
+ii  ros-humble-tf2-tools                                            0.25.16-1jammy.20250728.072413          amd64        tf2_tools
+ii  ros-humble-tinyxml-vendor                                       0.8.3-2jammy.20250701.023457            amd64        CMake shim over the tinxml library.
+ii  ros-humble-tinyxml2-vendor                                      0.7.6-1jammy.20250701.023438            amd64        Wrapper around tinyxml2, providing nothing but a dependency on tinyxml2, on some systems.
+ii  ros-humble-tl-expected                                          1.0.2-2jammy.20250701.023527            amd64        C++11/14/17 std::expected with functional-style extensions
+ii  ros-humble-tlsf                                                 0.7.0-2jammy.20250718.233139            amd64        TLSF allocator version 2.4.6
+ii  ros-humble-tlsf-cpp                                             0.13.0-2jammy.20250719.024649           amd64        C++ stdlib-compatible wrapper around tlsf allocator and ROS2 examples
+ii  ros-humble-topic-monitor                                        0.20.5-1jammy.20250719.041011           amd64        Package containing tools for monitoring ROS 2 topics.
+ii  ros-humble-tracetools                                           4.1.1-1jammy.20250718.233947            amd64        Tracing wrapper for ROS 2.
+ii  ros-humble-trajectory-msgs                                      4.9.0-1jammy.20250719.005446            amd64        A package containing some robot trajectory message definitions.
+ii  ros-humble-transmission-interface                               2.51.0-1jammy.20250719.033637           amd64        transmission_interface contains data structures for representing mechanical transmissions, methods for propagating values between actuator and joint spaces and tooling to support this.
+ii  ros-humble-tricycle-controller                                  2.49.1-1jammy.20250731.182659           amd64        Controller for a tricycle drive mobile base
+ii  ros-humble-tricycle-steering-controller                         2.49.1-1jammy.20250731.185826           amd64        Steering controller with tricycle kinematics.
+ii  ros-humble-turtlebot3-applications                              1.3.3-2jammy.20250728.080321            amd64        ROS packages for the turtlebot3 applications (meta package)
+ii  ros-humble-turtlebot3-applications-msgs                         1.0.1-2jammy.20250719.010006            amd64        Message and service types: custom messages and services for TurtleBot3 Applications packages
+ii  ros-humble-turtlebot3-applications-msgs-dbgsym                  1.0.1-2jammy.20250719.010006            amd64        debug symbols for ros-humble-turtlebot3-applications-msgs
+ii  ros-humble-turtlebot3-aruco-tracker                             1.3.3-2jammy.20250728.065809            amd64        ArUco Tracker for TurtleBot3 Examples.
+ii  ros-humble-turtlebot3-automatic-parking                         1.3.3-2jammy.20250719.021130            amd64        Package for turtlebot3 automatic_parking.
+ii  ros-humble-turtlebot3-automatic-parking-vision                  1.3.3-2jammy.20250725.170247            amd64        Automatic Parking Vision for TurtleBot3 Examples.
+ii  ros-humble-turtlebot3-autorace                                  1.2.2-1jammy.20250719.041058            amd64        ROS 2 meta packages for turtlebot3_autorace
+ii  ros-humble-turtlebot3-autorace-camera                           1.2.2-1jammy.20250719.021134            amd64        ROS 2 packages for camera calibration and image processing in TurtleBot AutoRace
+ii  ros-humble-turtlebot3-autorace-detect                           1.2.2-1jammy.20250719.021135            amd64        ROS 2 packages for turtlebot3_autorace_detect
+ii  ros-humble-turtlebot3-autorace-mission                          1.2.2-1jammy.20250719.021133            amd64        ROS 2 packages for turtlebot3_autorace_mission
+ii  ros-humble-turtlebot3-cartographer                              2.3.3-1jammy.20250728.083755            amd64        ROS 2 launch scripts for cartographer
+ii  ros-humble-turtlebot3-description                               2.3.3-1jammy.20250719.001133            amd64        3D models of the TurtleBot3 for simulation and visualization
+ii  ros-humble-turtlebot3-example                                   2.3.3-1jammy.20250719.020807            amd64        This package provides four basic examples for TurtleBot3 (i.e., interactive marker, object detection, patrol and position control).
+ii  ros-humble-turtlebot3-fake-node                                 2.3.8-1jammy.20250728.072156            amd64        Package for TurtleBot3 fake node.
+ii  ros-humble-turtlebot3-fake-node-dbgsym                          2.3.8-1jammy.20250728.072156            amd64        debug symbols for ros-humble-turtlebot3-fake-node
+ii  ros-humble-turtlebot3-follower                                  1.3.3-2jammy.20250728.075925            amd64        TurtleBot3 Follower Example for ROS2.
+ii  ros-humble-turtlebot3-follower-dbgsym                           1.3.3-2jammy.20250728.075925            amd64        debug symbols for ros-humble-turtlebot3-follower
+ii  ros-humble-turtlebot3-gazebo                                    2.3.8-1jammy.20250728.091259            amd64        Gazebo simulation package for the TurtleBot3
+ii  ros-humble-turtlebot3-home-service-challenge                    1.0.5-1jammy.20250731.223232            amd64        ROS packages for the Turtlebot3 Home Service Challenge (meta package)
+ii  ros-humble-turtlebot3-home-service-challenge-aruco              1.0.5-1jammy.20250725.170247            amd64        Using aruco package for turtlebot3_home_service_challenge
+ii  ros-humble-turtlebot3-home-service-challenge-core               1.0.5-1jammy.20250731.223101            amd64        Core package for turtlebot3_home_service_challenge
+ii  ros-humble-turtlebot3-home-service-challenge-manipulator        1.0.5-1jammy.20250731.222734            amd64        Manipulator controller package for turtlebot3_home_service_challenge
+ii  ros-humble-turtlebot3-home-service-challenge-manipulator-dbgsym 1.0.5-1jammy.20250731.222734            amd64        debug symbols for ros-humble-turtlebot3-home-service-challenge-manipulator
+ii  ros-humble-turtlebot3-home-service-challenge-tools              1.0.5-1jammy.20250731.222150            amd64        turtlebot3_home_service_challenge_tools
+ii  ros-humble-turtlebot3-manipulation                              2.2.1-1jammy.20250731.222757            amd64        ROS 2 package for turtlebot3_manipulation
+ii  ros-humble-turtlebot3-manipulation-bringup                      2.2.1-1jammy.20250731.190715            amd64        ROS 2 package for turtlebot3_manipulation
+ii  ros-humble-turtlebot3-manipulation-cartographer                 2.2.1-1jammy.20250728.103123            amd64        ROS 2 launch scripts for cartographer
+ii  ros-humble-turtlebot3-manipulation-description                  2.2.1-1jammy.20250728.103035            amd64        ROS 2 package for turtlebot3_manipulation_description
+ii  ros-humble-turtlebot3-manipulation-hardware                     2.2.1-1jammy.20250719.033640            amd64        ROS 2 package for turtlebot3_manipulation_hardware
+ii  ros-humble-turtlebot3-manipulation-hardware-dbgsym              2.2.1-1jammy.20250719.033640            amd64        debug symbols for ros-humble-turtlebot3-manipulation-hardware
+ii  ros-humble-turtlebot3-manipulation-moveit-config                2.2.1-1jammy.20250728.105143            amd64        An automatically generated package with all the configuration and launch files for using the turtlebot3_manipulation with the MoveIt Motion Planning Framework
+ii  ros-humble-turtlebot3-manipulation-navigation2                  2.2.1-1jammy.20250728.103151            amd64        ROS 2 launch scripts for navigation2
+ii  ros-humble-turtlebot3-manipulation-teleop                       2.2.1-1jammy.20250731.222148            amd64        Ros2 Package of the turtlebot3_manipulation_teleop
+ii  ros-humble-turtlebot3-manipulation-teleop-dbgsym                2.2.1-1jammy.20250731.222148            amd64        debug symbols for ros-humble-turtlebot3-manipulation-teleop
+ii  ros-humble-turtlebot3-msgs                                      2.4.0-1jammy.20250719.011911            amd64        Message and service types: custom messages and services for TurtleBot3 packages for ROS 2
+ii  ros-humble-turtlebot3-msgs-dbgsym                               2.4.0-1jammy.20250719.011911            amd64        debug symbols for ros-humble-turtlebot3-msgs
+ii  ros-humble-turtlebot3-navigation2                               2.3.3-1jammy.20250728.104723            amd64        ROS 2 launch scripts for navigation2
+ii  ros-humble-turtlebot3-node                                      2.3.3-1jammy.20250725.170133            amd64        TurtleBot3 driver node that include diff drive controller, odometry and tf node
+ii  ros-humble-turtlebot3-node-dbgsym                               2.3.3-1jammy.20250725.170133            amd64        debug symbols for ros-humble-turtlebot3-node
+ii  ros-humble-turtlebot3-panorama                                  1.3.3-2jammy.20250728.074939            amd64        Package for turtlebot3 panorama.
+ii  ros-humble-turtlebot3-panorama-dbgsym                           1.3.3-2jammy.20250728.074939            amd64        debug symbols for ros-humble-turtlebot3-panorama
+ii  ros-humble-turtlebot3-teleop                                    2.3.3-1jammy.20250719.021139            amd64        Teleoperation node using keyboard for TurtleBot3.
+ii  ros-humble-turtlebot3-yolo-object-detection                     1.3.3-2jammy.20250719.040730            amd64        YOLO-based object detection for TurtleBot3
+ii  ros-humble-turtlesim                                            1.4.2-1jammy.20250719.031907            amd64        turtlesim is a tool made for teaching ROS and ROS packages.
+ii  ros-humble-twist-mux                                            4.3.0-1jammy.20250719.041856            amd64        Twist multiplexer, which multiplex several velocity commands (topics) and allows to priorize or disable them (locks).
+ii  ros-humble-twist-mux-msgs                                       3.0.1-1jammy.20250719.011938            amd64        The twist_mux msgs and actions package
+ii  ros-humble-uncrustify-vendor                                    2.0.2-2jammy.20250701.023540            amd64        Wrapper around uncrustify, providing nothing but a dependency on uncrustify, on some systems.
+ii  ros-humble-unique-identifier-msgs                               2.2.1-3jammy.20250719.002320            amd64        ROS messages for universally unique identifiers.
+ii  ros-humble-urdf                                                 2.6.1-1jammy.20250719.000820            amd64        This package contains a C++ parser for the Unified Robot Description Format (URDF), which is an XML format for representing a robot model.
+ii  ros-humble-urdf-parser-plugin                                   2.6.1-1jammy.20250718.233712            amd64        This package contains a C++ base class for URDF parsers.
+ii  ros-humble-urdfdom                                              3.0.2-2jammy.20250718.233620            amd64        A library to access URDFs using the DOM model.
+ii  ros-humble-urdfdom-headers                                      1.0.6-2jammy.20250701.012413            amd64        C++ headers for URDF.
+ii  ros-humble-urdfdom-py                                           1.2.1-1jammy.20250719.035811            amd64        Python implementation of the URDF parser.
+ii  ros-humble-velocity-controllers                                 2.49.1-1jammy.20250731.185437           amd64        Generic controller for forwarding commands.
+ii  ros-humble-velodyne-description                                 2.0.3-1jammy.20250719.001130            amd64        URDF and meshes describing Velodyne laser scanners.
+ii  ros-humble-velodyne-gazebo-plugins                              2.0.3-1jammy.20250719.051021            amd64        Gazebo plugin to provide simulated data from Velodyne laser scanners.
+ii  ros-humble-velodyne-simulator                                   2.0.3-1jammy.20250719.051528            amd64        Metapackage allowing easy installation of Velodyne simulation components.
+ii  ros-humble-visualization-msgs                                   4.9.0-1jammy.20250719.010019            amd64        A package containing some visualization and interaction related message definitions.
+ii  ros-humble-warehouse-ros                                        2.0.5-1jammy.20250728.075930            amd64        Persistent storage of ROS messages
+ii  ros-humble-xacro                                                2.0.13-1jammy.20250718.231447           amd64        Xacro (XML Macros) Xacro is an XML macro language.
+ii  ros-humble-yaml-cpp-vendor                                      8.0.2-1jammy.20250701.023557            amd64        Wrapper around yaml-cpp, it provides a fixed CMake module and an ExternalProject build of it.
+ii  ros-humble-zstd-vendor                                          0.15.15-1jammy.20250716.201156          amd64        Zstd compression vendor package, providing a dependency for Zstd.

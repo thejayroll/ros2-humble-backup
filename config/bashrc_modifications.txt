@@ -1,0 +1,5 @@
+110:# sources /etc/bash.bashrc).
+121:source /opt/ros/humble/setup.bash
+122:source ~/ros2_ws/install/setup.bash
+124:export GAZEBO_MODEL_PATH=$GAZEBO_MODEL_PATH:/opt/ros/humble/share/turtlebot3_gazebo/models/
+126:source ~/ros2_ws/install/setup.bash
